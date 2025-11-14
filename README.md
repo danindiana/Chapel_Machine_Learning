@@ -1,3 +1,5 @@
+<div align="center">
+
 ```
 ╔═══════════════════════════════════════════════════════════════════════════════╗
 ║                                                                               ║
@@ -26,52 +28,56 @@
 ╚═══════════════════════════════════════════════════════════════════════════════╝
 ```
 
-<div align="center">
+</div>
 
-```
+```diff
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ MAINFRAME CONNECTION ESTABLISHED                         [SYSTEM ONLINE] ◉ │
+│ MAINFRAME CONNECTION ESTABLISHED                      [SYSTEM ONLINE] ● │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                             │
-│  >> INITIALIZING NEURAL NETWORK CORE............................ [████] OK │
-│  >> LOADING TENSOR OPERATIONS............................... [██████] OK │
-│  >> ACTIVATING DISTRIBUTED COMPUTE NODES.................... [██████] OK │
-│  >> SYNCING PARALLEL DATA LOADERS........................... [██████] OK │
-│  >> CALIBRATING GRADIENT DESCENT ENGINES.................... [██████] OK │
++ >> INITIALIZING NEURAL NETWORK CORE............................ [████] OK │
++ >> LOADING TENSOR OPERATIONS............................... [██████] OK │
++ >> ACTIVATING DISTRIBUTED COMPUTE NODES.................... [██████] OK │
++ >> SYNCING PARALLEL DATA LOADERS........................... [██████] OK │
++ >> CALIBRATING GRADIENT DESCENT ENGINES.................... [██████] OK │
 │                                                                             │
-│  STATUS: ALL SYSTEMS NOMINAL                                                │
-│  VERSION: GPT-4 GENERATED ARCHITECTURE v1.0                                 │
-│  LANGUAGE: Chapel (Cray Inc. Parallel Programming Language)                 │
-│  MODE: HIGH-PERFORMANCE COMPUTING ENABLED                                   │
++ STATUS: ALL SYSTEMS NOMINAL                                                │
+! VERSION: GPT-4 GENERATED ARCHITECTURE v1.0                                 │
+! LANGUAGE: Chapel (Cray Inc. Parallel Programming Language)                 │
+! MODE: HIGH-PERFORMANCE COMPUTING ENABLED                                   │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-**[EXPERIMENTAL]** | **[PARALLEL-FIRST]** | **[HPC-OPTIMIZED]** | **[AI-GENERATED]**
+<div align="center">
+
+```diff
+! [EXPERIMENTAL] | [PARALLEL-FIRST] | [HPC-OPTIMIZED] | [AI-GENERATED]
+```
 
 </div>
 
 ---
 
-## ╔═══╗ MISSION BRIEFING
+## <span style="color:#33FF33">╔═══╗ MISSION BRIEFING</span>
 
-```
+```diff
 ┌──────────────────────────────────────────────────────────────┐
-│ OBJECTIVE: Can GPT-4 write useful, novel Chapel programming │
-│            language software such as machine learning        │
-│            libraries, GPU drivers, and other types of code?  │
+! OBJECTIVE: Can GPT-4 write useful, novel Chapel programming │
+!            language software such as machine learning        │
+!            libraries, GPU drivers, and other types of code?  │
 │                                                              │
-│ STATUS:    ████████████████████░░░░░░░░  [IN PROGRESS] 67%  │
++ STATUS:    ████████████████████░░░░░░░░  [IN PROGRESS] 67%  │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-This repository contains a **machine learning framework** written entirely in the **Chapel programming language**, designed to leverage Chapel's powerful parallel computing capabilities for high-performance neural network training and inference.
+This repository contains a **<span style="color:#00FF00">machine learning framework</span>** written entirely in the **<span style="color:#FFAA00">Chapel programming language</span>**, designed to leverage Chapel's powerful parallel computing capabilities for <span style="color:#00FFFF">high-performance neural network training and inference</span>.
 
 ---
 
-## ╔═══╗ SYSTEM ARCHITECTURE
+## <span style="color:#33FF33">╔═══╗ SYSTEM ARCHITECTURE</span>
 
-### 🎯 Core Architecture Diagram
+### 🎯 <span style="color:#FFAA00">Core Architecture Diagram</span>
 
 ```mermaid
 graph TB
@@ -143,7 +149,7 @@ graph TB
     style LOSS fill:#e2904a,stroke:#8a582e,color:#fff
 ```
 
-### 🔄 Training Workflow
+### 🔄 <span style="color:#FFAA00">Training Workflow</span>
 
 ```mermaid
 sequenceDiagram
@@ -193,7 +199,7 @@ sequenceDiagram
     deactivate T
 ```
 
-### 📊 Data Flow Pipeline
+### 📊 <span style="color:#FFAA00">Data Flow Pipeline</span>
 
 ```mermaid
 flowchart LR
@@ -256,7 +262,7 @@ flowchart LR
     style OPT fill:#e24ae2,stroke:#8a2e8a,color:#fff
 ```
 
-### 🏗️ Layer Hierarchy
+### 🏗️ <span style="color:#FFAA00">Layer Hierarchy</span>
 
 ```mermaid
 classDiagram
@@ -346,7 +352,7 @@ classDiagram
     SGD ..> Tensor
 ```
 
-### 🔗 Module Dependencies
+### 🔗 <span style="color:#FFAA00">Module Dependencies</span>
 
 ```mermaid
 graph TD
@@ -424,7 +430,7 @@ graph TD
     style TENSOR fill:#e76f51,stroke:#d62828,color:#fff
 ```
 
-### 🔄 Git Repository Structure
+### 🔄 <span style="color:#FFAA00">Git Repository Structure</span>
 
 ```mermaid
 gitGraph
@@ -479,122 +485,122 @@ gitGraph
 
 ---
 
-## ╔═══╗ COMPONENT MANIFEST
+## <span style="color:#33FF33">╔═══╗ COMPONENT MANIFEST</span>
 
-```
+```diff
 ┌────────────────────────────────────────────────────────────────────┐
-│ MODULE INVENTORY                                    [STATUS: OK] ◉ │
++ MODULE INVENTORY                                    [STATUS: OK] ● │
 ├────────────────────────────────────────────────────────────────────┤
 │                                                                    │
-│  📊 DATA PIPELINE                                                  │
-│  ├─ DataLoaderV1.chpl.........................[█████████] ONLINE  │
-│  ├─ DataLoader_Schematic.chpl.................[█████████] ONLINE  │
-│  ├─ DataLoader_dataaugment.chpl...............[█████████] ONLINE  │
-│  └─ Utils.chpl.................................[█████████] ONLINE  │
+! 📊 DATA PIPELINE                                                  │
++ ├─ DataLoaderV1.chpl.........................[█████████] ONLINE  │
++ ├─ DataLoader_Schematic.chpl.................[█████████] ONLINE  │
++ ├─ DataLoader_dataaugment.chpl...............[█████████] ONLINE  │
++ └─ Utils.chpl.................................[█████████] ONLINE  │
 │                                                                    │
-│  🧠 NEURAL NETWORK LAYERS                                          │
-│  ├─ Conv2D.chpl................................[█████████] ONLINE  │
-│  ├─ MaxPool2D.chpl.............................[█████████] ONLINE  │
-│  ├─ MaxPool2D_with_Padding.chpl................[█████████] ONLINE  │
-│  ├─ MaxPool2D_with_Padding_and_Stride.chpl.....[█████████] ONLINE  │
-│  ├─ MaxPool2D_with_Backward.chpl...............[█████████] ONLINE  │
-│  ├─ MaxPool2D_validitycheck.chpl...............[█████████] ONLINE  │
-│  ├─ FullyConnected.chpl........................[█████████] ONLINE  │
-│  ├─ ReLu.chpl..................................[█████████] ONLINE  │
-│  └─ SoftMax.chpl...............................[█████████] ONLINE  │
+! 🧠 NEURAL NETWORK LAYERS                                          │
++ ├─ Conv2D.chpl................................[█████████] ONLINE  │
++ ├─ MaxPool2D.chpl.............................[█████████] ONLINE  │
++ ├─ MaxPool2D_with_Padding.chpl................[█████████] ONLINE  │
++ ├─ MaxPool2D_with_Padding_and_Stride.chpl.....[█████████] ONLINE  │
++ ├─ MaxPool2D_with_Backward.chpl...............[█████████] ONLINE  │
++ ├─ MaxPool2D_validitycheck.chpl...............[█████████] ONLINE  │
++ ├─ FullyConnected.chpl........................[█████████] ONLINE  │
++ ├─ ReLu.chpl..................................[█████████] ONLINE  │
++ └─ SoftMax.chpl...............................[█████████] ONLINE  │
 │                                                                    │
-│  📉 LOSS FUNCTIONS                                                 │
-│  ├─ CrossEntropyLoss.chpl......................[█████████] ONLINE  │
-│  └─ CrossEntropyLossv2.chpl....................[█████████] ONLINE  │
+! 📉 LOSS FUNCTIONS                                                 │
++ ├─ CrossEntropyLoss.chpl......................[█████████] ONLINE  │
++ └─ CrossEntropyLossv2.chpl....................[█████████] ONLINE  │
 │                                                                    │
-│  🎯 OPTIMIZERS                                                     │
-│  ├─ SGD_simple.chpl............................[█████████] ONLINE  │
-│  ├─ SGD_expanded.chpl..........................[█████████] ONLINE  │
-│  └─ SGD_expanded_Nesterov.chpl.................[█████████] ONLINE  │
+! 🎯 OPTIMIZERS                                                     │
++ ├─ SGD_simple.chpl............................[█████████] ONLINE  │
++ ├─ SGD_expanded.chpl..........................[█████████] ONLINE  │
++ └─ SGD_expanded_Nesterov.chpl.................[█████████] ONLINE  │
 │                                                                    │
-│  🏗️  MODEL ARCHITECTURE                                            │
-│  ├─ Model_Simple.chpl..........................[█████████] ONLINE  │
-│  └─ Model_Schematic.chpl.......................[█████████] ONLINE  │
+! 🏗️  MODEL ARCHITECTURE                                            │
++ ├─ Model_Simple.chpl..........................[█████████] ONLINE  │
++ └─ Model_Schematic.chpl.......................[█████████] ONLINE  │
 │                                                                    │
-│  🎓 TRAINING & TESTING                                             │
-│  ├─ Train.chpl.................................[█████████] ONLINE  │
-│  └─ Test.chpl..................................[█████████] ONLINE  │
+! 🎓 TRAINING & TESTING                                             │
++ ├─ Train.chpl.................................[█████████] ONLINE  │
++ └─ Test.chpl..................................[█████████] ONLINE  │
 │                                                                    │
-│  📝 DOCUMENTATION                                                  │
-│  ├─ README.md..................................[█████████] ONLINE  │
-│  ├─ dialouge.txt...............................[█████████] ONLINE  │
-│  └─ LICENSE....................................[█████████] ONLINE  │
+! 📝 DOCUMENTATION                                                  │
++ ├─ README.md..................................[█████████] ONLINE  │
++ ├─ dialouge.txt...............................[█████████] ONLINE  │
++ └─ LICENSE....................................[█████████] ONLINE  │
 │                                                                    │
 └────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## ╔═══╗ FEATURE SPECIFICATIONS
+## <span style="color:#33FF33">╔═══╗ FEATURE SPECIFICATIONS</span>
 
-```
+```diff
 ╔════════════════════════════════════════════════════════════════╗
-║ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ SYSTEM CAPABILITIES ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ║
+! ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ SYSTEM CAPABILITIES ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ║
 ╚════════════════════════════════════════════════════════════════╝
 ```
 
-### 🔧 **Layer Components**
+### 🔧 **<span style="color:#00FFFF">Layer Components</span>**
 
-- **Conv2D**: 2D Convolutional layers with configurable kernels, stride, and padding
-- **MaxPool2D**: Max pooling with multiple variants (basic, padding, stride, backward pass)
-- **FullyConnected**: Dense layers for classification
-- **ReLU**: Rectified Linear Unit activation
-- **SoftMax**: Output normalization for multi-class classification
+- **<span style="color:#33FF33">Conv2D</span>**: 2D Convolutional layers with configurable kernels, stride, and padding
+- **<span style="color:#33FF33">MaxPool2D</span>**: Max pooling with multiple variants (basic, padding, stride, backward pass)
+- **<span style="color:#33FF33">FullyConnected</span>**: Dense layers for classification
+- **<span style="color:#33FF33">ReLU</span>**: Rectified Linear Unit activation
+- **<span style="color:#33FF33">SoftMax</span>**: Output normalization for multi-class classification
 
-### 📉 **Loss Functions**
+### 📉 **<span style="color:#00FFFF">Loss Functions</span>**
 
-- **CrossEntropyLoss**: Standard classification loss with gradient computation
+- **<span style="color:#FF8800">CrossEntropyLoss</span>**: Standard classification loss with gradient computation
 - Multiple implementations (v1, v2) for different use cases
 
-### 🎯 **Optimizers**
+### 🎯 **<span style="color:#00FFFF">Optimizers</span>**
 
-- **SGD**: Stochastic Gradient Descent
-  - Simple variant
-  - Momentum support
-  - Nesterov accelerated gradient
-  - Learning rate decay scheduling
+- **<span style="color:#FFAA00">SGD</span>**: Stochastic Gradient Descent
+  - <span style="color:#33FF33">✓</span> Simple variant
+  - <span style="color:#33FF33">✓</span> Momentum support
+  - <span style="color:#33FF33">✓</span> Nesterov accelerated gradient
+  - <span style="color:#33FF33">✓</span> Learning rate decay scheduling
 
-### 📊 **Data Management**
+### 📊 **<span style="color:#00FFFF">Data Management</span>**
 
-- **DataLoader**: Efficient batch processing
-  - Configurable batch sizes
-  - Multi-worker parallel loading
-  - Shuffling with seed control
-  - Built-in data augmentation support
-- **Utils**: Helper functions
+- **<span style="color:#33FF33">DataLoader</span>**: Efficient batch processing
+  - <span style="color:#33FF33">✓</span> Configurable batch sizes
+  - <span style="color:#33FF33">✓</span> Multi-worker parallel loading
+  - <span style="color:#33FF33">✓</span> Shuffling with seed control
+  - <span style="color:#33FF33">✓</span> Built-in data augmentation support
+- **<span style="color:#33FF33">Utils</span>**: Helper functions
   - `shuffle()`: In-place array shuffling
   - `trainTestSplit()`: Dataset splitting
   - `accuracy()`: Metric computation
   - `standardize()`: Data normalization
 
-### 🎓 **Training & Evaluation**
+### 🎓 **<span style="color:#00FFFF">Training & Evaluation</span>**
 
-- **Train Module**: Complete training loop
-  - Epoch management
-  - Automatic gradient computation
-  - Optimizer integration
-  - Loss tracking
-- **Test Module**: Model evaluation
-  - Batch-wise inference
-  - Accuracy calculation
-  - Prediction extraction
+- **<span style="color:#FFAA00">Train Module</span>**: Complete training loop
+  - <span style="color:#33FF33">✓</span> Epoch management
+  - <span style="color:#33FF33">✓</span> Automatic gradient computation
+  - <span style="color:#33FF33">✓</span> Optimizer integration
+  - <span style="color:#33FF33">✓</span> Loss tracking
+- **<span style="color:#FFAA00">Test Module</span>**: Model evaluation
+  - <span style="color:#33FF33">✓</span> Batch-wise inference
+  - <span style="color:#33FF33">✓</span> Accuracy calculation
+  - <span style="color:#33FF33">✓</span> Prediction extraction
 
 ---
 
-## ╔═══╗ QUICK START PROTOCOL
+## <span style="color:#33FF33">╔═══╗ QUICK START PROTOCOL</span>
 
-```
+```diff
 ┌──────────────────────────────────────────────────────────────┐
-│ >> SYSTEM INITIALIZATION SEQUENCE                            │
++ >> SYSTEM INITIALIZATION SEQUENCE                            │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-### 📥 **Installation**
+### 📥 **<span style="color:#FFAA00">Installation</span>**
 
 ```bash
 # Clone the mainframe repository
@@ -605,7 +611,7 @@ cd Chapel_Machine_Learning
 chpl --version
 ```
 
-### 🚀 **Basic Usage Example**
+### 🚀 **<span style="color:#FFAA00">Basic Usage Example</span>**
 
 ```chapel
 use Train;
@@ -650,111 +656,111 @@ tester.test();
 
 ---
 
-## ╔═══╗ PERFORMANCE METRICS
+## <span style="color:#33FF33">╔═══╗ PERFORMANCE METRICS</span>
 
-```
+```diff
 ╔═══════════════════════════════════════════════════════════════╗
-║  📊 BENCHMARK DASHBOARD                                       ║
+! 📊 BENCHMARK DASHBOARD                                       ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  ⚡ Parallel Efficiency:        ████████████░░░░░░  [82%]    ║
-║  🚀 Memory Optimization:        ███████████░░░░░░░  [75%]    ║
-║  🎯 Training Throughput:        ██████████░░░░░░░░  [68%]    ║
-║  🔄 Data Pipeline Speed:        █████████████░░░░░  [88%]    ║
-║  💾 GPU Acceleration:           ███░░░░░░░░░░░░░░░  [WIP]    ║
++ ⚡ Parallel Efficiency:        ████████████░░░░░░  [82%]    ║
++ 🚀 Memory Optimization:        ███████████░░░░░░░  [75%]    ║
+! 🎯 Training Throughput:        ██████████░░░░░░░░  [68%]    ║
++ 🔄 Data Pipeline Speed:        █████████████░░░░░  [88%]    ║
+- 💾 GPU Acceleration:           ███░░░░░░░░░░░░░░░  [WIP]    ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
-**Key Advantages:**
-- 🔸 **Parallel-First Design**: Leverages Chapel's `coforall` for true parallel execution
-- 🔸 **HPC Optimized**: Built for supercomputing environments
-- 🔸 **Distributed Memory**: Native support for multi-node computation
-- 🔸 **Type Safety**: Strong typing catches errors at compile time
+**<span style="color:#00FFFF">Key Advantages:</span>**
+- 🔸 **<span style="color:#33FF33">Parallel-First Design</span>**: Leverages Chapel's `coforall` for true parallel execution
+- 🔸 **<span style="color:#33FF33">HPC Optimized</span>**: Built for supercomputing environments
+- 🔸 **<span style="color:#33FF33">Distributed Memory</span>**: Native support for multi-node computation
+- 🔸 **<span style="color:#FFAA00">Type Safety</span>**: Strong typing catches errors at compile time
 
 ---
 
-## ╔═══╗ DEVELOPMENT STATUS
+## <span style="color:#33FF33">╔═══╗ DEVELOPMENT STATUS</span>
 
-```
+```diff
 ┌────────────────────────────────────────────────────────────────┐
-│ PROJECT TIMELINE                                               │
+! PROJECT TIMELINE                                               │
 ├────────────────────────────────────────────────────────────────┤
 │                                                                │
-│  [████████████████████████████████████░░░░░░] 85% COMPLETE    │
++ [████████████████████████████████████░░░░░░] 85% COMPLETE    │
 │                                                                │
-│  ✓ Core tensor operations                                     │
-│  ✓ Basic layer implementations                                │
-│  ✓ Forward propagation                                        │
-│  ✓ Backward propagation (partial)                             │
-│  ✓ SGD optimizer with variants                                │
-│  ✓ Data loading pipeline                                      │
-│  ✓ Training loop                                              │
-│  ✓ Testing/evaluation                                         │
-│  ▶ GPU acceleration (in progress)                             │
-│  ○ Additional optimizers (Adam, RMSprop)                      │
-│  ○ Batch normalization                                        │
-│  ○ Dropout regularization                                     │
-│  ○ Advanced augmentation                                      │
-│  ○ Model serialization                                        │
-│  ○ Distributed training                                       │
++ ✓ Core tensor operations                                     │
++ ✓ Basic layer implementations                                │
++ ✓ Forward propagation                                        │
+! ✓ Backward propagation (partial)                             │
++ ✓ SGD optimizer with variants                                │
++ ✓ Data loading pipeline                                      │
++ ✓ Training loop                                              │
++ ✓ Testing/evaluation                                         │
+! ▶ GPU acceleration (in progress)                             │
+- ○ Additional optimizers (Adam, RMSprop)                      │
+- ○ Batch normalization                                        │
+- ○ Dropout regularization                                     │
+- ○ Advanced augmentation                                      │
+- ○ Model serialization                                        │
+- ○ Distributed training                                       │
 │                                                                │
 └────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## ╔═══╗ CONTRIBUTING
+## <span style="color:#33FF33">╔═══╗ CONTRIBUTING</span>
 
-```
+```diff
 ┌─────────────────────────────────────────────────────────────┐
-│  🤝 JOIN THE PARALLEL COMPUTING REVOLUTION!                 │
++ 🤝 JOIN THE PARALLEL COMPUTING REVOLUTION!                 │
 │                                                             │
-│  We welcome contributions from:                             │
-│  • Chapel language enthusiasts                              │
-│  • HPC researchers                                          │
-│  • Machine learning engineers                               │
-│  • Parallel computing specialists                           │
++ We welcome contributions from:                             │
+! • Chapel language enthusiasts                              │
+! • HPC researchers                                          │
+! • Machine learning engineers                               │
+! • Parallel computing specialists                           │
 │                                                             │
-│  Areas for contribution:                                    │
-│  ├─ New layer implementations                               │
-│  ├─ Optimization algorithms                                 │
-│  ├─ GPU/accelerator support                                 │
-│  ├─ Documentation improvements                              │
-│  ├─ Benchmark suites                                        │
-│  └─ Example applications                                    │
++ Areas for contribution:                                    │
+! ├─ New layer implementations                               │
+! ├─ Optimization algorithms                                 │
+! ├─ GPU/accelerator support                                 │
+! ├─ Documentation improvements                              │
+! ├─ Benchmark suites                                        │
+! └─ Example applications                                    │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## ╔═══╗ LICENSE
+## <span style="color:#FFAA00">╔═══╗ LICENSE</span>
 
-```
+```diff
 ┌─────────────────────────────────────────────────────────────┐
-│  📜 Apache License 2.0                                      │
+! 📜 Apache License 2.0                                      │
 │                                                             │
-│  This software is provided "as-is" for experimental and    │
-│  research purposes. Use in production at your own risk.    │
+! This software is provided "as-is" for experimental and    │
+! research purposes. Use in production at your own risk.    │
 │                                                             │
-│  See LICENSE file for full details.                        │
++ See LICENSE file for full details.                        │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## ╔═══╗ ACKNOWLEDGMENTS
+## <span style="color:#33FF33">╔═══╗ ACKNOWLEDGMENTS</span>
 
-```
+```diff
 ╔═══════════════════════════════════════════════════════════════╗
-║  🎖️  CREDITS                                                  ║
+! 🎖️  CREDITS                                                  ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  • Chapel Programming Language (Cray Inc. / HPE)              ║
-║  • GPT-4 (OpenAI) - Primary code generation                   ║
-║  • Chapel Community - Documentation & support                 ║
-║  • HPC Research Community                                     ║
++ • Chapel Programming Language (Cray Inc. / HPE)              ║
++ • GPT-4 (OpenAI) - Primary code generation                   ║
++ • Chapel Community - Documentation & support                 ║
++ • HPC Research Community                                     ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
@@ -763,24 +769,26 @@ tester.test();
 
 <div align="center">
 
-```
+```diff
 ╔═══════════════════════════════════════════════════════════════╗
 ║                                                               ║
-║            >> END OF TRANSMISSION <<                          ║
+! ▓▓▓▓▓▓▓▓▓▓▓▓ >> END OF TRANSMISSION << ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ║
 ║                                                               ║
-║  [SYSTEM STATUS: OPERATIONAL]  [UPTIME: ∞]  [ERRORS: 0]      ║
++ [SYSTEM STATUS: OPERATIONAL]  [UPTIME: ∞]  [ERRORS: 0]      ║
 ║                                                               ║
-║            Made with ⚡ in Chapel                              ║
++ Made with ⚡ in Chapel                                        ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
-**[CHAPEL]** | **[PARALLEL]** | **[HPC]** | **[ML]** | **[EXPERIMENTAL]**
+```diff
+! [CHAPEL] | [PARALLEL] | [HPC] | [ML] | [EXPERIMENTAL]
+```
 
 ---
 
-*"The future of machine learning is parallel, distributed, and written in Chapel."*
+*<span style="color:#00FF00">"The future of machine learning is parallel, distributed, and written in Chapel."</span>*
 
-⬆️ [Back to Top](#) ⬆️
+<span style="color:#FFAA00">⬆️ [Back to Top](#) ⬆️</span>
 
 </div>
