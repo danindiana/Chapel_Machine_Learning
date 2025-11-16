@@ -1,0 +1,84 @@
+# Chapel compiled files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+*.tmp
+
+# Chapel build artifacts
+chpl_*
+*.chpl_launcher
+*.makefile
+*.tmp_*
+
+# Chapel runtime files
+.chpl/
+.chplenv
+
+# Compiler generated files
+*.ll
+*.bc
+*.s
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+.project
+.settings/
+.classpath
+
+# Python (for potential helper scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Data files
+*.csv
+*.json
+*.h5
+*.hdf5
+*.npy
+*.npz
+data/
+datasets/
+checkpoints/
+*.pth
+*.ckpt
+
+# Logs and outputs
+*.log
+logs/
+outputs/
+results/
+
+# OS files
+Thumbs.db
+.DS_Store
+._.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Test outputs
+test_results/
+coverage/
+
+# Profiling data
+*.prof
+*.perf
